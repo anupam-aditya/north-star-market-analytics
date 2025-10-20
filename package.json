@@ -1,0 +1,26 @@
+{
+  "name": "north-star-market-analytics",
+  "version": "1.0.0",
+  "description": "A lightweight, high-signal market analytics product that benchmarks equities vs. precious metals in INR",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "cd frontend && npm run start",
+    "lint": "cd frontend && npm run lint"
+  },
+  "keywords": [
+    "market-analytics",
+    "equities",
+    "precious-metals",
+    "gold",
+    "silver",
+    "investment-comparison",
+    "india"
+  ],
+  "author": "Anupam Aditya",
+  "license": "UNLICENSED"
+}
