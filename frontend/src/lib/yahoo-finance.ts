@@ -1,4 +1,4 @@
-import { PriceData, AssetData, AssetConfig, USDINR_SYMBOL } from '@/types';
+import { PriceData, AssetData, USDINR_SYMBOL } from '@/types';
 
 interface YahooFinanceResponse {
   chart: {
@@ -17,7 +17,7 @@ interface YahooFinanceResponse {
         }>;
       };
     }>;
-    error?: any;
+    error?: unknown;
   };
 }
 

@@ -6,7 +6,7 @@ interface KPIChipProps {
   period: string;
 }
 
-export default function KPIChip({ horizon, return: returnValue, period }: KPIChipProps) {
+export default function KPIChip({ horizon, return: returnValue }: KPIChipProps) {
   const isPositive = returnValue >= 0;
   const colorClass = isPositive ? 'text-green-600 bg-green-50' : 'text-red-600 bg-red-50';
   const borderClass = isPositive ? 'border-green-200' : 'border-red-200';

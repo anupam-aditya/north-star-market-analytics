@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { useParams, useRouter } from 'next/navigation';
-import { AssetData, ASSET_CONFIGS, USDINR_SYMBOL } from '@/types';
+import { AssetData, ASSET_CONFIGS } from '@/types';
 import { yahooFinanceAPI } from '@/lib/yahoo-finance';
 import ComparisonChart from '@/components/ComparisonChart';
 import KPIChip from '@/components/KPIChip';
